@@ -1,0 +1,42 @@
+
+.poll-title {
+    text-align: center;
+    color: #263449;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.options-list > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 18px;
+    background-color: #f3f4f6;
+    border-radius: 10px;
+}
+
+.options-list p {
+    margin: 0;
+    font-size: 16px;
+}
+
+.leader {
+    text-align: center;
+    font-size: 21px;
+    font-weight: bold;
+    color: #2563eb;
+    margin: 20px 0;
+}
+.error-message {
+    color: red;
+    font-size: 13px;
+    margin-top: 5px;
+}
